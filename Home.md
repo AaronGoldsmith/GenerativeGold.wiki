@@ -1,3 +1,3 @@
 Welcome to the GenerativeGold wiki!
 
-Start at HomePage.html
+Start at homePage.html
